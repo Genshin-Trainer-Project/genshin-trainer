@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://i.imgur.com/ТВОЯ_ССЫЛКА_НА_КАРТИНКУ.png" alt="Genshin Impact Trainer" width="800">
+  <img src="https://i.postimg.cc/0jyg0zgG/you-are-a-professional-youtube-2026-12-02T13-36-41.png" alt="Genshin Impact Trainer" width="800">
 </p>
 
 <p align="center">
